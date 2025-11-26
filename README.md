@@ -49,3 +49,4 @@ Bu rehber, TEKNOFEST 2025 kapsamında Hepsiburada işbirliğiyle düzenlenen "Ad
 Bu repoları harmanlayarak **Türkiye adreslerine özel çalışan bir yapay zeka destekli adres çözümleme sistemi** oluşturabilirsin.
 
 Dilersen temel bir GitHub iskeleti, örnek veri ve çalışır bir pipeline hazırlayabilirim. Kullanmak istediğin teknolojileri (örneğin libpostal mı, dedupe mi?) belirtmen yeterli. 🙌
+.

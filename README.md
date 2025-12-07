@@ -1,90 +1,96 @@
-# 🚀 TEKNOFEST 2025 - Yapay Zeka Destekli Adres Çözümleme Yarışması
+# 🚀 TEKNOFEST 2025 - Yapay Zeka Destekli Adres Çözümleme
 
 <div align="center">
 
-![TEKNOFEST](https://cdn.teknofest.org/media/upload/userFormUpload/teknofest-2024_dK4j.png)
-*(Görsel temsilidir)*
+![TEKNOFEST Banner](assets/banner.png)
 
-**Hepsiburada İşbirliğiyle Düzenlenen Yapay Zeka Yarışması için Kapsamlı Çözüm Rehberi ve Kaynak Deposu**
+## 🏆 Hepsiburada & Teknofest Adres Çözümleme Hackathonu
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Status](https://img.shields.io/badge/durum-aktif-success.svg)]()
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github)](CONTRIBUTING.md)
+[![Teknofest](https://img.shields.io/badge/Teknofest-2025-red?style=for-the-badge&logo=rocket)](https://www.teknofest.org/)
+[![Durum](https://img.shields.io/badge/Durum-Aktif-success?style=for-the-badge)]()
+
+**Yarışma İçin En Kapsamlı Başlangıç Rehberi, Araç Kiti ve Strateji Haritası**
+
+[📜 Şartnameyi Oku](docs/) •
+[🗺️ Yol Haritası](yol2.md) •
+[🛠️ Araçlar](#-araçlar-ve-teknolojiler) •
+[🤝 Katkıda Bulun](CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## 📖 Hakkında
+## 🌟 Proje Hakkında
 
-Bu repository, TEKNOFEST 2025 kapsamında düzenlenen **Yapay Zeka Destekli Adres Çözümleme Yarışması**na katılacak ekipler için bir rehber niteliğindedir. Adres verilerini temizleme, eşleştirme, normalizasyon ve çözümleme süreçlerinde kullanılabilecek açık kaynak araçları, stratejik yol haritalarını ve teknik kaynakları içerir.
+Bu repository, **TEKNOFEST 2025** kapsamında düzenlenen Adres Çözümleme Yarışması'na katılacak ekiplere **süper güç** kazandırmak için hazılanmıştır! 🚀
 
-> **⚠️ Önemli Not**: Yarışma şartnamesi ve detaylı kurallar `docs/` klasörü altındaki PDF dosyasında mevcuttur.
+Adres verileriyle boğuşurken kaybolmayın! Burada, karmaşık adres metinlerini yapılandırılmış, temiz ve koordinatlı verilere dönüştürmek için ihtiyacınız olan her şeyi bulacaksınız.
 
-## �️ İçerik Haritası
-
-*   **[docs/](docs/)**: Yarışma şartnamesi ve resmi dokümanlar.
-*   **[yolharitası.md](yolharitası.md)**: Başlangıç seviyesi yol haritası ve strateji.
-*   **[yol2.md](yol2.md)**: İleri seviye, ultra detaylı teknik yol haritası ve pipeline önerileri.
-*   **[1_usaddress/](1_usaddress/)**: Referans amaçlı eklenen adres ayrıştırma kütüphanesi örneği.
+> **💡 Vizyonumuz:** Türkiye'deki adres veri kaliliği problemini en son teknoloji AI modelleriyle çözmek!
 
 ---
 
-## � Yol Haritası (Özet)
+## 📂 İçerik Vitrini
 
-Bu proje size uçtan uca bir çözüm geliştirme süreci sunar. Detaylar için **[yol2.md](yol2.md)** dosyasını inceleyebilirsiniz.
+| Dosya / Klasör | Açıklama |
+| :--- | :--- |
+| **[`docs/`](docs/)** | 📄 Yarışma şartnamesi ve resmi kurallar burada. |
+| **[`yolharitası.md`](yolharitası.md)** | 🧭 Başlangıç seviyesi strateji ve görev dağılımı. |
+| **[`yol2.md`](yol2.md)** | 🧠 **MASTER CLASS:** İleri seviye teknik pipeline ve mimari tasarım. |
+| **[`1_usaddress/`](1_usaddress/)** | 🧩 Python tabanlı örnek bir adres ayrıştırma modülü. |
 
-### 1. 🔍 Derin Analiz ve Planlama
-*   Sorunun doğasını anlama (Yapılandırılmamış metinler, hatalı girişler).
-*   Veri setini analiz etme.
-*   Türkiye adres sistemi terminolojisine hakim olma.
+---
 
-### 2. 🧹 Veri Ön İşleme
-*   Türkçe karakter normalizasyonu.
-*   Kısaltmaların genişletilmesi (Mah. -> Mahalle).
-*   Gürültü temizleme (Regex).
+## ⚡ Hızlı Başlangıç
 
-### 3. 🧠 Bileşen Ayıklama (NER)
-*   Rule-based yaklaşımlar.
-*   Derin öğrenme modelleri (BERT, BiLSTM-CRF) ile varlık isimlendirme.
-*   `[MAH]`, `[ILCE]`, `[SOK]` gibi etiketleme.
+Projenin yol haritasını takip ederek sıfırdan zirveye çıkabilirsiniz:
 
-### 4. 🔗 Benzerlik ve Eşleştirme
-*   Fuzzy matching (Levenshtein, Jaccard).
-*   Vektör tabanlı benzerlik (Cosine Similarity).
-*   Coğrafi doğrulama (GIS).
+1.  **Analiz Et**: `yolharitası.md` dosyasını ekibinizle inceleyin.
+2.  **Planla**: `yol2.md` dosyasındaki pipeline mimarisini baz alarak kendi çözümünüzü kurgulayın.
+3.  **Geliştir**: Aşağıdaki araçları kullanarak kodlamaya başlayın!
 
 ---
 
 ## 🛠️ Araçlar ve Teknolojiler
 
-Projenizde kullanabileceğiniz önerilen açık kaynak kütüphaneler:
+Bu yarışmada fark yaratmanızı sağlayacak açık kaynak cephaneliği:
 
-### � Adres Normalizasyonu
-*   **[libpostal](https://github.com/openvenues/libpostal)**: Uluslararası adres parsing standardı.
-*   **[usaddress](https://github.com/datamade/usaddress)**: Python tabanlı adres ayrıştırıcı (Repo içinde mevcut).
+### 🧹 Veri Temizleme & Normalizasyon
+*   `libpostal` 🌍 - Adres parsing dünyasının ağır siklet şampiyonu.
+*   `usaddress` 🇺🇸 - Öğretilebilir adres ayrıştırıcı (Repo içinde mevcut!).
 
-### 🧮 Benzerlik ve Temizlik
-*   **[fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy)** / **[rapidfuzz](https://github.com/maxbachmann/RapidFuzz)**: Metin benzerliği.
-*   **[dedupe](https://github.com/dedupeio/dedupe)**: Veri tekilleştirme.
+### 🔍 Eşleştirme & Benzerlik (The Magic ✨)
+*   `fuzzywuzzy` & `rapidfuzz` ⚡ - Kelime hatalarını affetmeyen benzerlik hesaplayıcılar.
+*   `dedupe` 👯‍♀️ - Mükürrer kayıtları bulup tekilleştiren yapay zeka.
 
-### �️ Coğrafi İşlemler (GIS)
-*   **[geopy](https://github.com/geopy/geopy)**: Geocoding işlemleri.
-*   **[OSM Nominatim](https://github.com/osm-search/Nominatim)**: Açık kaynak adres çözümleme servisi.
+### 📍 Coğrafi Zeka (GIS)
+*   `geopy` 🌐 - Adreslerinizi harita koordinatlarına dönüştürün.
+*   `Nominatim` 🗺️ - OpenStreetMap gücüyle ücretsiz geocoding.
 
 ---
 
-## 🤝 Katkıda Bulunma
+## 📈 Repo İstatistikleri
 
-Bu proje topluluk katkısına açıktır! Eksik gördüğünüz bir araç veya kütüphane varsa eklemekten çekinmeyin.
-Lütfen [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını okuyun.
+![Alt](https://repobeats.axiom.co/api/embed/3c734006c64993149d5870077c5703058852ab16.svg "Repobeats analytics image")
 
-## 📄 Lisans
+---
 
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
+## <div align="center">🤝 Katkıda Bulunanlar</div>
+
+Bu proje, açık kaynak topluluğunun gücüyle büyüyor. Siz de katkıda bulunun, isminiz burada parlasın! ✨
+
+<div align="center">
+  <a href="https://github.com/bahattinyunuscetin/ai_hackathon/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=bahattinyunuscetin/ai_hackathon" />
+  </a>
+</div>
 
 ---
 
 <div align="center">
-  <b>TEKNOFEST 2025'te Başarılar Dileriz! �</b>
+  <b>TEKNOFEST 2025'te Başarılar Dileriz! 🚀</b><br>
+  <sub>Created with ❤️ for the AI Community</sub>
 </div>

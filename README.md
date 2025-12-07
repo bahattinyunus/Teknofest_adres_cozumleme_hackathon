@@ -1,52 +1,90 @@
-# 🧠 Yapay Zeka Destekli Adres Çözümleme Hackathon Rehberi
+# 🚀 TEKNOFEST 2025 - Yapay Zeka Destekli Adres Çözümleme Yarışması
 
-Bu rehber, TEKNOFEST 2025 kapsamında Hepsiburada işbirliğiyle düzenlenen "Adres Eşleştirme / Çözümleme" temalı hackathon için referans alınabilecek açık kaynak projeleri içermektedir. Adres verileriyle çalışırken kullanabileceğiniz NLP, veri madenciliği ve coğrafi bilgi sistemleri tabanlı araçlar aşağıda sıralanmıştır.
+<div align="center">
 
----
+![TEKNOFEST](https://cdn.teknofest.org/media/upload/userFormUpload/teknofest-2024_dK4j.png)
+*(Görsel temsilidir)*
 
-## 📦 1. Adres Normalizasyonu ve NLP Tabanlı Çözümler
+**Hepsiburada İşbirliğiyle Düzenlenen Yapay Zeka Yarışması için Kapsamlı Çözüm Rehberi ve Kaynak Deposu**
 
-* 🔗 [libpostal](https://github.com/openvenues/libpostal): Adres parsing ve normalizasyonu için en güçlü açık kaynak araçlardan biri.
-* 🔗 [pypostal](https://github.com/openvenues/pypostal): libpostal'ın Python wrapper'ı.
-* 🔗 [dedupe](https://github.com/dedupeio/dedupe): ML tabanlı adres eşleştirme ve veri birleştirme aracı.
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Status](https://img.shields.io/badge/durum-aktif-success.svg)]()
 
----
-
-## 🧮 2. Adres Benzerlik Skorlaması ve Veri Temizleme
-
-* 🔗 [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy): Metin benzerliği hesaplamak için.
-* 🔗 [rapidfuzz](https://github.com/maxbachmann/RapidFuzz): fuzzywuzzy'nin hızlı versiyonu.
-* 🔗 [recordlinkage](https://github.com/J535D165/recordlinkage): Veri eşleştirme, duplicate tespiti için kullanışlı.
+</div>
 
 ---
 
-## 🗺️ 3. Coğrafi Bilgi Sistemleri (GIS) ile Destekli Çözümler
+## 📖 Hakkında
 
-* 🔗 [geopy](https://github.com/geopy/geopy): Adresleri koordinatlara çevirmek için.
-* 🔗 [OpenStreetMap Nominatim](https://github.com/osm-search/Nominatim): Açık kaynak geocoding servisi.
-* 🔗 [pelias](https://github.com/pelias/pelias): Büyük ölçekli açık kaynak arama ve geocoding motoru.
+Bu repository, TEKNOFEST 2025 kapsamında düzenlenen **Yapay Zeka Destekli Adres Çözümleme Yarışması**na katılacak ekipler için bir rehber niteliğindedir. Adres verilerini temizleme, eşleştirme, normalizasyon ve çözümleme süreçlerinde kullanılabilecek açık kaynak araçları, stratejik yol haritalarını ve teknik kaynakları içerir.
 
----
+> **⚠️ Önemli Not**: Yarışma şartnamesi ve detaylı kurallar `docs/` klasörü altındaki PDF dosyasında mevcuttur.
 
-## 🤖 4. Hazır Proje ve Uygulamalar
+## �️ İçerik Haritası
 
-* 🔗 [AddressNet](https://github.com/ukgovdatascience/address-net): Derin öğrenme tabanlı adres çözümleyici.
-* 🔗 [usaddress](https://github.com/datamade/usaddress): ABD adresleri için, ancak mantığı Türkiye’ye uyarlanabilir.
-* 🔗 [data-cleaning](https://github.com/learnDataSci/data-cleaning): Veri temizleme ve adres işlemeye dair örnekler içeriyor.
-
----
-
-## 🔧 Yapılabilecek Kombinasyonlar (Pipeline Önerileri)
-
-1. **Libpostal + Rapidfuzz** kombinasyonu ile adres normalizasyonu + benzerlik skoru hesaplama.
-2. **Geopy + Nominatim** ile konumsal doğrulama.
-3. **Dedupe** ile adres kayıtlarındaki çoğaltmaları (duplicate) temizleme.
+*   **[docs/](docs/)**: Yarışma şartnamesi ve resmi dokümanlar.
+*   **[yolharitası.md](yolharitası.md)**: Başlangıç seviyesi yol haritası ve strateji.
+*   **[yol2.md](yol2.md)**: İleri seviye, ultra detaylı teknik yol haritası ve pipeline önerileri.
+*   **[1_usaddress/](1_usaddress/)**: Referans amaçlı eklenen adres ayrıştırma kütüphanesi örneği.
 
 ---
 
-## 🚀 Öneri
+## � Yol Haritası (Özet)
 
-Bu repoları harmanlayarak **Türkiye adreslerine özel çalışan bir yapay zeka destekli adres çözümleme sistemi** oluşturabilirsin.
+Bu proje size uçtan uca bir çözüm geliştirme süreci sunar. Detaylar için **[yol2.md](yol2.md)** dosyasını inceleyebilirsiniz.
 
-Dilersen temel bir GitHub iskeleti, örnek veri ve çalışır bir pipeline hazırlayabilirim. Kullanmak istediğin teknolojileri (örneğin libpostal mı, dedupe mi?) belirtmen yeterli. 🙌
-.
+### 1. 🔍 Derin Analiz ve Planlama
+*   Sorunun doğasını anlama (Yapılandırılmamış metinler, hatalı girişler).
+*   Veri setini analiz etme.
+*   Türkiye adres sistemi terminolojisine hakim olma.
+
+### 2. 🧹 Veri Ön İşleme
+*   Türkçe karakter normalizasyonu.
+*   Kısaltmaların genişletilmesi (Mah. -> Mahalle).
+*   Gürültü temizleme (Regex).
+
+### 3. 🧠 Bileşen Ayıklama (NER)
+*   Rule-based yaklaşımlar.
+*   Derin öğrenme modelleri (BERT, BiLSTM-CRF) ile varlık isimlendirme.
+*   `[MAH]`, `[ILCE]`, `[SOK]` gibi etiketleme.
+
+### 4. 🔗 Benzerlik ve Eşleştirme
+*   Fuzzy matching (Levenshtein, Jaccard).
+*   Vektör tabanlı benzerlik (Cosine Similarity).
+*   Coğrafi doğrulama (GIS).
+
+---
+
+## 🛠️ Araçlar ve Teknolojiler
+
+Projenizde kullanabileceğiniz önerilen açık kaynak kütüphaneler:
+
+### � Adres Normalizasyonu
+*   **[libpostal](https://github.com/openvenues/libpostal)**: Uluslararası adres parsing standardı.
+*   **[usaddress](https://github.com/datamade/usaddress)**: Python tabanlı adres ayrıştırıcı (Repo içinde mevcut).
+
+### 🧮 Benzerlik ve Temizlik
+*   **[fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy)** / **[rapidfuzz](https://github.com/maxbachmann/RapidFuzz)**: Metin benzerliği.
+*   **[dedupe](https://github.com/dedupeio/dedupe)**: Veri tekilleştirme.
+
+### �️ Coğrafi İşlemler (GIS)
+*   **[geopy](https://github.com/geopy/geopy)**: Geocoding işlemleri.
+*   **[OSM Nominatim](https://github.com/osm-search/Nominatim)**: Açık kaynak adres çözümleme servisi.
+
+---
+
+## 🤝 Katkıda Bulunma
+
+Bu proje topluluk katkısına açıktır! Eksik gördüğünüz bir araç veya kütüphane varsa eklemekten çekinmeyin.
+Lütfen [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını okuyun.
+
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
+
+---
+
+<div align="center">
+  <b>TEKNOFEST 2025'te Başarılar Dileriz! �</b>
+</div>

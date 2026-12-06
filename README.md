@@ -94,3 +94,6 @@ Bu proje, açık kaynak topluluğunun gücüyle büyüyor. Siz de katkıda bulun
   <b>TEKNOFEST 2025'te Başarılar Dileriz! 🚀</b><br>
   <sub>Created with ❤️ for the AI Community</sub>
 </div>
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

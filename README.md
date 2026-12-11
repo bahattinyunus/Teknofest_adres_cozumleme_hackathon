@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.teknofest.org/">
+    <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
+  </a>
+</p>
+
 # 🚀 TEKNOFEST 2025 - Yapay Zeka Destekli Adres Çözümleme
 
 <div align="center">
@@ -95,12 +101,20 @@ Bu proje, açık kaynak topluluğunun gücüyle büyüyor. Siz de katkıda bulun
   <sub>Created with ❤️ for the AI Community</sub>
 </div>
 <p align="center">
-  <a href="https://www.teknofest.org/">
-    <img src="https://img.shields.io/badge/TEKNOFEST-Projesi-0B3D91?style=for-the-badge" alt="TEKNOFEST Projesi" />
-  </a>
+  <img src="https://img.shields.io/badge/TEKNOFEST-2026-0B3D91?style=for-the-badge&logoColor=white" alt="TEKNOFEST 2026" />
+  <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING-111827?style=for-the-badge" alt="Arat Dynamics Engineering" />
+</p>
+
+<h3 align="center">TEKNOFEST Projesi</h3>
+
+<p align="center">
+  <strong>İnovasyon · Mühendislik · Geleceğin Teknolojileri</strong><br/>
+  <sub>Designed &amp; engineered by <strong>Arat Dynamics</strong></sub><br/>
+  <sub>Bahattin Yunus ÇETİN</sub>
 </p>
 
 <p align="center">
-  <strong>TEKNOFEST Projesi</strong><br/>
-  <sub>Design by <strong>Arat Dynamics</strong> · Bahattin Yunus ÇETİN</sub>
+  <a href="https://www.teknofest.org/">TEKNOFEST</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/bahattinyunus">Arat Dynamics</a>
 </p>
